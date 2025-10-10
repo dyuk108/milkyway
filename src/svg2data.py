@@ -197,27 +197,8 @@ for layer in data:
         svg += '</mask>\n'
     
 svg += '</g>\n' # конец всей группы id="milkyway"
-
-
-# for i in range(len(layers)): # По группам ("слоям")
-    
-#     svg += f'<path fill-rule="evenodd" d="\n' # каждый уровень - один path, несколько замкнутых кривых Безье
-#     for n in range(layers[i][0]-1, layers[i][1]): # по кривым Безье
-#         curve = 'M '
-#         for j in range(len(paths2[n]['M_x'])): # по точкам
-#             curve += f'{(720-paths2[n]['M_x'][j]):.3f},{paths2[n]['M_y'][j]:.3f} '
-
-#         curve += 'C '
-#         for j in range(len(paths2[n]['C_x'])): # по точкам
-#             curve += f'{(720-paths2[n]['C_x'][j]):.3f},{paths2[n]['C_y'][j]:.3f} '
-#         curve += 'Z'
-
-#         svg += curve + '\n'
-#     svg += '"/>\n'
-    
-# svg += '</g>\n' # конец всей группы id="milkyway"
-
 svg += '</svg>' # завершающий тег
+
 filename = 'milkyway_gen.svg'
 f = open(filename, 'w')
 f.write(svg)
